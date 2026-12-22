@@ -45,12 +45,12 @@ Total: **5,184** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 5 | 5 | 2 | 0 | 0 | 10 |
-| last180d | 2026-06-24 | 5 | 5 | 2 | 0 | 1 | 13 |
-| 360d | 2025-12-26 | 7 | 6 | 3 | 0 | 2 | 16 |
-| last720d | 2024-12-31 | 8 | 9 | 3 | 1 | 7 | 44 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 5 | 5 | 2 | 0 | 0 | 10 |
+| last180d | 2026-06-25 | 5 | 5 | 2 | 0 | 1 | 13 |
+| 360d | 2025-12-27 | 7 | 6 | 3 | 0 | 2 | 16 |
+| last720d | 2025-01-01 | 8 | 9 | 3 | 1 | 7 | 44 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for serpl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:38:25Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:54:13Z._
