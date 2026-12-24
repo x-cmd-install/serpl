@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2572312,
       "digest": "sha256:5e0ef9e3b19ba0933669053c5368e7a6ad61eca3d73f3412b90da91e45a95c10",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-10-10T22:06:26Z",
       "updated_at": "2026-10-10T22:06:27Z",
       "browser_download_url": "https://github.com/yassinebridi/serpl/releases/download/0.3.11/serpl-0.3.11-linux-i686.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2402473,
       "digest": "sha256:244a8756b63e169f67db23de444c0536b087520bfd6ddb240985ba59b9bd0564",
-      "download_count": 301,
+      "download_count": 305,
       "created_at": "2026-10-10T22:05:26Z",
       "updated_at": "2026-10-10T22:05:27Z",
       "browser_download_url": "https://github.com/yassinebridi/serpl/releases/download/0.3.11/serpl-0.3.11-linux-x86_64.tar.gz"
